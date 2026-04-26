@@ -1,0 +1,30 @@
+[
+  {
+    "type": "valid",
+    "firstName": "jorj",
+    "lastName": "George",
+    "email": "jorj@yahoo.com",
+    "gender": "Female",
+    "mobile": "9876543210",
+    "dob": "01 Apr 2010",
+    "subjects": ["Social"],
+    "hobbies": ["Sports", "Reading"],
+    "address": "Valid address",
+    "state": "Haryana",
+    "city": "Panipat"
+  },
+  {
+    "type": "invalid",
+    "firstName": "",
+    "lastName": "",
+    "email": "invalid-email",
+    "gender": "Female",
+    "mobile": "123",
+    "dob": "01 Apr 2010",
+    "subjects": [],
+    "hobbies": [],
+    "address": "",
+    "state": "Haryana",
+    "city": "Panipat"
+  }
+]
